@@ -1,0 +1,2 @@
+# khadamatitech-testnet
+khadamati
